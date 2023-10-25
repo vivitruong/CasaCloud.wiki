@@ -1,1 +1,2 @@
-Welcome to the CasaCloud wiki!
+# Welcome to the CasaCloud wiki! 
+CasaCloud is a website clone, inspired by Airbnb. Casacloud is an online booking website that lets users listing their house/condo/room for vacaation rentals and tourism activities.
